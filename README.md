@@ -151,6 +151,4 @@ MIT License – feel free to use and modify for your projects.
 
 ---
 
-If you want, I can also **add a small diagram** showing the flow from Postgres → SQS → JSON file, which will make your README **much more visually appealing** for GitHub.
 
-Do you want me to do that?
